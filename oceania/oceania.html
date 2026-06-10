@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="oceania.css">
+  <title>La Lluvia en Oceanía</title>
+  </head>
+<body>
+ 
+<header>
+  <h1>🌏 La Lluvia en Oceanía</h1>
+  <p>Entre la Gran Barrera de Coral y el desierto Australiano</p>
+</header>
+ 
+<nav>
+  <ul>
+    <li><a href="#curiosidades">Curiosidades</a></li>
+    <li><a href="#promedios">Promedios</a></li>
+    <li><a href="#cultivos">Cultivos</a></li>
+    <li><a href="#pronostico">Pronóstico</a></li>
+  </ul>
+  <a href="http://127.0.0.1:5500/lluvia.index.html" class="btn-volver">← Volver al inicio</a>
+</nav>
+ 
+<main>
+  <div class="nube-deco">
+    <div class="cielo-deco">
+      <div class="nube-d"></div>
+      <div class="gota-d gd1"></div>
+      <div class="gota-d gd2"></div>
+      <div class="gota-d gd3"></div>
+    </div>
+  </div>
+ 
+  <section id="curiosidades">
+    <h2>💧 Datos curiosos sobre la lluvia en Oceanía</h2>
+    <ul>
+      <li>Australia es el continente habitado más seco del mundo, con un promedio de solo 470 mm anuales.</li>
+      <li>El norte de Queensland, Australia, recibe más de 4000 mm al año durante la temporada de monzones.</li>
+      <li>Nueva Zelanda tiene una costa oeste extremadamente lluviosa gracias a los vientos del Pacífico que chocan con los Alpes del Sur.</li>
+      <li>Papúa Nueva Guinea tiene selvas tropicales que reciben más de 3000 mm de lluvia anual.</li>
+      <li>Las islas del Pacífico como Hawái (considerada parte de Oceanía) tienen algunos de los lugares más lluviosos del mundo; el Monte Waialeale recibe hasta 12.000 mm al año.</li>
+    </ul>
+  </section>
+ 
+  <section id="promedios">
+    <h2>📊 Promedio de lluvia anual por zona</h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <div class="valor">4000 mm</div>
+        <div class="etiqueta">Norte de Queensland (más lluvioso)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">1200 mm</div>
+        <div class="etiqueta">Nueva Zelanda (promedio)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">470 mm</div>
+        <div class="etiqueta">Australia (promedio nacional)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">200 mm</div>
+        <div class="etiqueta">Interior australiano (zona más seca)</div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="cultivos">
+    <h2>🌾 Cultivos que dependen de la lluvia</h2>
+    <ul>
+      <li><strong>Trigo:</strong> Australia es uno de los mayores exportadores mundiales; se cultiva en zonas con 300–500 mm de lluvia invernal.</li>
+      <li><strong>Caña de azúcar:</strong> Queensland es el principal productor australiano, dependiente de lluvias tropicales de más de 1200 mm.</li>
+      <li><strong>Kiwi:</strong> Nueva Zelanda es el segundo exportador mundial; requiere entre 1000 y 1500 mm bien distribuidos.</li>
+      <li><strong>Macadamia:</strong> nuez originaria de Australia que necesita lluvias regulares de entre 1000 y 2000 mm.</li>
+      <li><strong>Coco:</strong> esencial en las islas del Pacífico, crece bien con lluvias de más de 1500 mm anuales.</li>
+    </ul>
+  </section>
+ 
+  <section id="pronostico">
+    <h2>🌦️ Pronóstico actual en ciudades de Oceanía</h2>
+    <p style="font-size:0.9rem; color:#666; margin-bottom:0.8rem;">Datos en tiempo real obtenidos de Open-Meteo.</p>
+    <div class="mapa-wrap">
+      <div class="ciudades-grid" id="ciudades-oceania">
+        <div class="loading-txt">Cargando datos del clima...</div>
+      </div>
+    </div>
+  </section>
+</main>
+ <script src="oceania.js"></script>
+<footer>
+  <p>🌏 Oceanía — La Magia de la Lluvia</p>
+  <p>© 2026 - Jader Mendoza</p>
+</footer>
+ 

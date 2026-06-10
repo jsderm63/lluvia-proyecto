@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #97cbf8, #c7eef0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background: #4facfe;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background: #00c6fb;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+
+ -- nube --
+
+
+.nube {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 80px;
+    background: #d2d1d1;
+    border-radius: 50px;
+    box-shadow: 60px 0 0 #d2d1d1, -60px 0 0 #d2d1d1, 30px -20px 0 #d2d1d1, -30px -20px 0 #d2d1d1;
+}
+
+
+.gota1 {
+    position: absolute;
+    top: 80px;
+    left: 41%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 30px;
+    background: #00bfff;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: caer 1.5s infinite ease-in;
+
+}
+
+.gota2 {
+    position: absolute;
+    top: 80px;
+    left: 20%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 30px;
+    background: #00bfff;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: caer 1s infinite ease-in;
+   }
+
+.gota3 {
+    position: absolute;
+    top: 80px;
+    left: 60%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 30px;
+    background: #00bfff;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: caer 1.3s infinite ease-in;
+   }
+
+   .gota4 {
+    position: absolute;
+    top: 80px;
+    left: 80%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 30px;
+    background: #00bfff;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: caer 1.1s infinite ease-in;
+   }
+
+   
+
+@keyframes caer {
+    0% {
+        top: 10px;
+        opacity: 1;
+    }
+    70% {
+        top: 550px;
+        opacity: 1;
+    }
+    100% {
+        top: 600px;
+        opacity: 0;
+    }
+}
+
+

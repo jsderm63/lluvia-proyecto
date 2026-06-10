@@ -1,0 +1,103 @@
+
+
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Lluvia en África</title>
+     <link rel="stylesheet" href="africa.css">
+</head>
+<body>
+
+<header>
+  <h1>🌍 La Lluvia en África
+    
+  </h1>
+  <p>El continente de los extremos: selvas tropicales y vastos desiertos</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#curiosidades">Curiosidades</a></li>
+    <li><a href="#promedios">Promedios</a></li>
+    <li><a href="#cultivos">Cultivos</a></li>
+    <li><a href="#pronostico">Pronóstico</a></li>
+  </ul>
+  <a href="http://127.0.0.1:5500/lluvia.index.html" class="btn-volver">← Volver al inicio</a>
+</nav>
+
+<main>
+
+  <div class="nube-deco">
+    <div class="cielo-deco">
+      <div class="nube-d"></div>
+      <div class="gota-d gd1"></div>
+      <div class="gota-d gd2"></div>
+      <div class="gota-d gd3"></div>
+    </div>
+  </div>
+
+  <section id="curiosidades">
+    <h2>💧 Datos curiosos sobre la lluvia en África</h2>
+    <ul>
+      <li>El río Congo es alimentado por una de las cuencas de lluvia más grandes del mundo.</li>
+      <li>El desierto del Sahara recibe menos de 25 mm de lluvia al año en muchas zonas.</li>
+      <li>La selva del Congo es la segunda selva tropical más grande del planeta, gracias a lluvias constantes de más de 2000 mm anuales.</li>
+      <li>En Etiopía, la estación de lluvias llamada <em>Kiremt</em> es esencial para la agricultura.</li>
+      <li>Madagascar tiene zonas con más de 3500 mm de lluvia al año en su costa este.</li>
+    </ul>
+  </section>
+
+  <section id="promedios">
+    <h2>📊 Promedio de lluvia anual por zona</h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <div class="valor">3200 mm</div>
+        <div class="etiqueta">Cuenca del Congo (más lluviosa)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">800 mm</div>
+        <div class="etiqueta">África del Este (promedio)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">25 mm</div>
+        <div class="etiqueta">Sahara (zona más seca)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">500 mm</div>
+        <div class="etiqueta">Sahel (zona de transición)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cultivos">
+    <h2>🌾 Cultivos que dependen de la lluvia</h2>
+    <ul>
+      <li><strong>Cacao:</strong> necesita entre 1500 y 2000 mm anuales. Ghana y Costa de Marfil son los mayores productores mundiales.</li>
+      <li><strong>Café:</strong> Etiopía, tierra de origen del café, depende de lluvias regulares en sus altiplanos.</li>
+      <li><strong>Maíz:</strong> cultivo base en África subsahariana, requiere entre 500 y 800 mm durante su ciclo.</li>
+      <li><strong>Sorgo y mijo:</strong> adaptados a zonas semiáridas del Sahel donde la lluvia es escasa e irregular.</li>
+      <li><strong>Plátano:</strong> muy cultivado en África Central gracias a las lluvias abundantes y constantes.</li>
+    </ul>
+  </section>
+
+  <section id="pronostico">
+    <h2>🌦️ Pronóstico actual en ciudades de África</h2>
+    <p style="font-size:0.9rem; color:#666; margin-bottom:0.8rem;">Datos en tiempo real obtenidos de Open-Meteo.</p>
+    <div class="mapa-wrap">
+      <div class="ciudades-grid" id="ciudades-africa">
+        <div class="loading-txt">Cargando datos del clima...</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="africa.js"></script>
+  
+</body>
+
+<footer>
+  <p>🌍 África — La Magia de la Lluvia</p>
+  <p>© 2026 - Jader Mendoza</p>
+</footer>

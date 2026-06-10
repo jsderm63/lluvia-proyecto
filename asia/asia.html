@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="asia.css">
+  <title>La Lluvia en Asia</title>
+
+  </head>
+<body>
+ 
+<header>
+  <h1>🌏 La Lluvia en Asia</h1>
+  <p>El monzón: el pulso de agua que da vida a miles de millones</p>
+</header>
+ 
+<nav>
+  <ul>
+    <li><a href="#curiosidades">Curiosidades</a></li>
+    <li><a href="#promedios">Promedios</a></li>
+    <li><a href="#cultivos">Cultivos</a></li>
+    <li><a href="#pronostico">Pronóstico</a></li>
+  </ul>
+  <a href="http://127.0.0.1:5500/lluvia.index.html" class="btn-volver">← Volver al inicio</a>
+</nav>
+ 
+<main>
+  <div class="nube-deco">
+    <div class="cielo-deco">
+      <div class="nube-d"></div>
+      <div class="gota-d gd1"></div>
+      <div class="gota-d gd2"></div>
+      <div class="gota-d gd3"></div>
+    </div>
+  </div>
+ 
+  <section id="curiosidades">
+    <h2>💧 Datos curiosos sobre la lluvia en Asia</h2>
+    <ul>
+      <li>Mawsynram, India, es considerado el lugar más lluvioso del mundo con más de 11.800 mm anuales.</li>
+      <li>El monzón asiático afecta a más de 3000 millones de personas cada año.</li>
+      <li>En Japón, la temporada de lluvias se llama <em>Tsuyu</em> y dura aproximadamente 6 semanas.</li>
+      <li>El desierto de Gobi, entre China y Mongolia, recibe menos de 200 mm de lluvia al año.</li>
+      <li>Bangladesh es uno de los países más vulnerables a las inundaciones causadas por lluvias monzónicas.</li>
+    </ul>
+  </section>
+ 
+  <section id="promedios">
+    <h2>📊 Promedio de lluvia anual por zona</h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <div class="valor">11.800 mm</div>
+        <div class="etiqueta">Mawsynram, India (récord mundial)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">2000 mm</div>
+        <div class="etiqueta">Asia Sudoriental (promedio)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">600 mm</div>
+        <div class="etiqueta">China central (promedio)</div>
+      </div>
+      <div class="tarjeta">
+        <div class="valor">100 mm</div>
+        <div class="etiqueta">Desierto de Gobi</div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="cultivos">
+    <h2>🌾 Cultivos que dependen de la lluvia</h2>
+    <ul>
+      <li><strong>Arroz:</strong> el cultivo más dependiente del monzón; Asia produce el 90% del arroz mundial. Requiere entre 1000 y 2000 mm.</li>
+      <li><strong>Té:</strong> India y China son los mayores productores. Las lluvias regulares son clave para la calidad de la hoja.</li>
+      <li><strong>Yute:</strong> Bangladesh produce el 70% mundial; necesita lluvias abundantes de 1500 a 2000 mm.</li>
+      <li><strong>Especias (pimienta, cardamomo):</strong> cultivos del sur de India que dependen de las lluvias monzónicas.</li>
+      <li><strong>Trigo:</strong> cultivado en las llanuras de India y Pakistán, depende de lluvias invernales de entre 250 y 750 mm.</li>
+    </ul>
+  </section>
+ 
+  <section id="pronostico">
+    <h2>🌦️ Pronóstico actual en ciudades de Asia</h2>
+    <p style="font-size:0.9rem; color:#666; margin-bottom:0.8rem;">Datos en tiempo real obtenidos de Open-Meteo.</p>
+    <div class="mapa-wrap">
+      <div class="ciudades-grid" id="ciudades-asia">
+        <div class="loading-txt">Cargando datos del clima...</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="asia.js"></script>
+ 
+<footer>
+  <p>🌏 Asia — La Magia de la Lluvia</p>
+  <p>© 2026 - Jader Mendoza</p>
+</footer>

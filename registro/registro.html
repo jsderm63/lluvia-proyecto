@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro</title>
+  <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>🌧️ Crear Cuenta</h2>
+
+    <input type="text"     id="nombre"   placeholder="Nombre completo"> <br>
+    <input type="text"     id="usuario"  placeholder="Usuario"> <br>
+    <input type="email"    id="correo"   placeholder="Correo electrónico"> <br>
+    <input type="password" id="password" placeholder="Contraseña"> <br>
+    <input type="password" id="password2" placeholder="Confirmar contraseña"> <br>
+
+    <button onclick="registrar()">Registrarse</button>
+
+    <p id="mensaje" class="error"></p>
+    <p style="margin-top:12px; font-size:13px; color:#555;">
+      ¿Ya tienes cuenta? <a href="http://127.0.0.1:5500/loguin.html" style="color:#4facfe;">Inicia sesión</a>
+    </p>
+  </div>
+
+  <!-- nube decorativa -->
+  <div class="cielo">
+    <div class="gota1"></div>
+    <div class="gota2"></div>
+    <div class="gota3"></div>
+    <div class="gota4"></div>
+  </div>
+
+  <script src="registro.js"></script>
+</body>
+</html>
